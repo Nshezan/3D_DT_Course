@@ -1,11 +1,10 @@
 # Midterm Assignment – Answer Sheet
  
 **Student name:** Naim Fardous Shezan
-**Student number:** [CONFIRM: your S number]
+**Student number:** S3673677
 **Date:** 16 December 2026
  
-<!-- Drafting notes (delete before submitting): every [CONFIRM: ...] marks a fact I could not verify. Resolve or delete each one. The section "Preparation: existing Digital Twins" is part of the template but not of the rubric: fill it in if time allows, or delete it. -->
- 
+
 ## Preparation: existing Digital Twins
  
 ### Example 1: _name of the Digital Twin_
