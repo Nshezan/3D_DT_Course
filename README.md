@@ -6,7 +6,7 @@
 
 ## Case
 
-A web-based digital twin of Windpark ATT (Almelo–Tubbergen–Twenterand), a proposed nine-turbine wind farm between Vriezenveen and Almelo, the Netherlands. The twin lets a municipal planner compare turbine layouts through noise bands per building, shadow flicker and visibility from five viewpoints, and it provides the results through an open OGC API – Features service. The project builds on my internship at Twinlink; the course work is a new open-source web twin. I use my own project data with the approval of the course coordinator (Data Option 1).
+A web-based digital twin of Windpark ATT (Almelo–Tubbergen–Twenterand), a proposed nine-turbine wind farm between Vriezenveen and Almelo, the Netherlands. The twin lets a municipal planner compare turbine layouts through noise bands per building, shadow flicker and visibility, and lets residents search their own address to see the noise, the visible turbines and the flicker at their house. The results are provided through an open OGC API – Features service. The web dashboard started during my internship at Twinlink; in this course I extend it with the OGC API service, per-building reports keyed on the BAG identifier, KNMI data, provenance labels and a user test. I use my own project data with the approval of the course coordinator (Data Option 1).
 
 ## Repository contents
 
