@@ -4,34 +4,6 @@
 **Student number:** S3673677
 **Date:** 16 December 2026
  
-## Preparation: existing Digital Twins
- 
-### Example 1: Amsterdam Energy Atlas
- 
-**Link for access:** https://amsterdamsmartcity.com/projects/energy-atlas
- 
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | Make residents aware of their energy use and show where savings and renewable energy are possible. |
-| What questions can it answer? | How much energy does a neighbourhood use? Where are solar or wind opportunities? Where can waste heat be reused? |
-| What is positive? | Open data on an interactive map, several partners, and a method that can be reused elsewhere. |
-| What would you have done differently? | Publish measurable targets and update dates, and keep the atlas visibly available. |
-| Who are the target audience and stakeholders? | Citizens, companies and developers; partners include TNO, Liander, Waternet, the City of Amsterdam and Vattenfall-Nuon. |
-| How are outcomes measured? | The page gives no metrics; effects are qualitative (awareness, waste-heat opportunities found). |
- 
-### Example 2: 3DBAG
- 
-**Link for access:** https://3dbag.nl
- 
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | Provide open 3D building models of the Netherlands in LoD1.2, 1.3 and 2.2. |
-| What questions can it answer? | The height, roof type and roof area of a building, as a base for energy, noise or flood analysis. |
-| What is positive? | Free (CC BY 4.0), nationwide, stable BAG identifiers, many formats and services (CityJSON, GeoPackage, OBJ, 3D Tiles, WFS). |
-| What would you have done differently? | Show data quality and scan year in the viewer; buildings built after the scan have no height. |
-| Who are the target audience and stakeholders? | Planners, researchers, developers and municipalities; produced by 3DGI and TU Delft. |
-| How are outcomes measured? | The viewer states no outcome metrics; quality is visible through attributes such as the point-cloud source. |
- 
 ## 1. Decision Making
  
 ### 1.1 Your study case
